@@ -47,4 +47,4 @@ If **any** of the three conditions are triggered (`moisture() || rain() || thund
 ## 🚀 Getting Started
 1. Clone this repository:
    ```bash
-   git clone https://github.com
+   git clone https://github.com/Ajitya-2013/Smart-Trigger-For-Water-Pump.git
